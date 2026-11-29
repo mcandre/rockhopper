@@ -121,6 +121,7 @@ Prior art, personal plugs, and tools for developing portable applications (inclu
 * [goreleaser](https://goreleaser.com/) - a crossplatform binary & package generator
 * [mcandre/chiri](https://github.com/mcandre/chiri) - a pure Rust package generator
 * [mcandre/crit](https://github.com/mcandre/crit) - an automated Rust multiplatform compiler
+* [mcandre/curlgen](https://mcandre.github.io/curlgen/) - a curl install command generator
 * [mcandre/tuco](https://github.com/mcandre/tuco) - an automated Go multiplatform compiler
 * [n4jm4/raspberry-pi-os](https://hub.docker.com/r/n4jm4/raspberry-pi-os) - a Docker base image for Raspberry Pi OS
 * [msitools](https://gitlab.gnome.org/GNOME/msitools) - a Linux framework for generating Windows MSI packages
